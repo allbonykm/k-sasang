@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: ksfrc-tezwv
+created: 2026-01-31T08:31:10+09:00

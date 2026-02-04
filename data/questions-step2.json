@@ -1,0 +1,253 @@
+[
+  {
+    "id": "step2_q1",
+    "step": 2,
+    "question": "땀을 흘린 후의 느낌은?",
+    "options": [
+      {
+        "text": "상쾌하고 기분이 좋다. 땀을 많이 흘리는 편이다",
+        "score": {
+          "taeeum": 3
+        },
+        "weight": 3
+      },
+      {
+        "text": "별다른 느낌이 없으며, 땀을 보통 정도로 흘린다",
+        "score": {
+          "soyang": 1,
+          "soeum": 1
+        },
+        "weight": 1
+      },
+      {
+        "text": "불편하고 기운이 빠진다. 땀을 거의 흘리지 않는다",
+        "score": {
+          "soeum": 3
+        },
+        "weight": 3
+      },
+      {
+        "text": "매우 불편하며 기력 소모가 심하다",
+        "score": {
+          "taeyang": 3
+        },
+        "weight": 3
+      }
+    ]
+  },
+  {
+    "id": "step2_q2",
+    "step": 2,
+    "question": "평소 소화 기능은 어떤가요?",
+    "options": [
+      {
+        "text": "소화가 잘 되고 식욕이 왕성하다",
+        "score": {
+          "taeeum": 2,
+          "soyang": 2
+        },
+        "weight": 2
+      },
+      {
+        "text": "대체로 괜찮지만 가끔 불편하다",
+        "score": {
+          "taeeum": 1,
+          "soyang": 1
+        },
+        "weight": 1
+      },
+      {
+        "text": "자주 소화불량이 있고 식욕이 약한 편이다",
+        "score": {
+          "soeum": 3
+        },
+        "weight": 3
+      },
+      {
+        "text": "소화는 잘 되지만 식욕이 없는 경우가 많다",
+        "score": {
+          "taeyang": 3
+        },
+        "weight": 3
+      }
+    ]
+  },
+  {
+    "id": "step2_q3",
+    "step": 2,
+    "question": "더위와 추위 중 어느 것이 더 힘든가요?",
+    "options": [
+      {
+        "text": "더위를 많이 타고, 시원한 곳을 선호한다",
+        "score": {
+          "soyang": 3
+        },
+        "weight": 3
+      },
+      {
+        "text": "둘 다 괜찮은 편이다",
+        "score": {
+          "taeeum": 1,
+          "soyang": 1
+        },
+        "weight": 1
+      },
+      {
+        "text": "추위를 많이 타고, 따뜻한 곳을 선호한다",
+        "score": {
+          "soeum": 3
+        },
+        "weight": 3
+      },
+      {
+        "text": "더위는 괜찮지만 추위에 약하다",
+        "score": {
+          "taeyang": 3
+        },
+        "weight": 3
+      }
+    ]
+  },
+  {
+    "id": "step2_q4",
+    "step": 2,
+    "question": "평소 손발의 체온은?",
+    "options": [
+      {
+        "text": "따뜻하거나 뜨거운 편이다",
+        "score": {
+          "soyang": 2
+        },
+        "weight": 2
+      },
+      {
+        "text": "보통이다",
+        "score": {
+          "taeeum": 1
+        },
+        "weight": 1
+      },
+      {
+        "text": "차갑고 수족냉증이 있다",
+        "score": {
+          "soeum": 3
+        },
+        "weight": 3
+      },
+      {
+        "text": "계절에 따라 변화가 심하다",
+        "score": {
+          "taeyang": 2
+        },
+        "weight": 2
+      }
+    ]
+  },
+  {
+    "id": "step2_q5",
+    "step": 2,
+    "question": "배변 습관은 어떤가요?",
+    "options": [
+      {
+        "text": "규칙적이고 변비는 거의 없다",
+        "score": {
+          "taeeum": 2,
+          "soyang": 2
+        },
+        "weight": 2
+      },
+      {
+        "text": "가끔 변비가 있지만 대체로 괜찮다",
+        "score": {
+          "taeeum": 1,
+          "soyang": 1
+        },
+        "weight": 1
+      },
+      {
+        "text": "자주 변비가 있고 불편하다",
+        "score": {
+          "soeum": 2
+        },
+        "weight": 2
+      },
+      {
+        "text": "설사를 자주 하거나 예민한 편이다",
+        "score": {
+          "taeyang": 3
+        },
+        "weight": 3
+      }
+    ]
+  },
+  {
+    "id": "step2_q6",
+    "step": 2,
+    "question": "평소 피부 상태는?",
+    "options": [
+      {
+        "text": "두껍고 거칠며 건조한 편이다",
+        "score": {
+          "taeeum": 2
+        },
+        "weight": 1
+      },
+      {
+        "text": "보통이며 트러블이 가끔 생긴다",
+        "score": {
+          "soyang": 2
+        },
+        "weight": 1
+      },
+      {
+        "text": "얇고 민감하며 쉽게 트러블이 생긴다",
+        "score": {
+          "soeum": 2
+        },
+        "weight": 1
+      },
+      {
+        "text": "건강하나 약간 거친 느낌이다",
+        "score": {
+          "taeyang": 2
+        },
+        "weight": 2
+      }
+    ]
+  },
+  {
+    "id": "step2_q7",
+    "step": 2,
+    "question": "물을 마시는 습관은?",
+    "options": [
+      {
+        "text": "물을 많이 마시지 않아도 괜찮다",
+        "score": {
+          "taeeum": 2
+        },
+        "weight": 2
+      },
+      {
+        "text": "자주 목이 마르고 찬물을 선호한다",
+        "score": {
+          "soyang": 3
+        },
+        "weight": 2
+      },
+      {
+        "text": "따뜻한 물을 자주 마신다",
+        "score": {
+          "soeum": 2
+        },
+        "weight": 2
+      },
+      {
+        "text": "갈증을 잘 느끼지 못한다",
+        "score": {
+          "taeyang": 2
+        },
+        "weight": 2
+      }
+    ]
+  }
+]

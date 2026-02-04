@@ -1,0 +1,6 @@
+# 모든 검색 엔진 허용
+User-agent: *
+Allow: /
+
+# Sitemap 위치
+Sitemap: https://your-domain.vercel.app/sitemap.xml

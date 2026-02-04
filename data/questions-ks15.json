@@ -1,0 +1,305 @@
+[
+    {
+        "id": "q1",
+        "step": 1,
+        "type": "input",
+        "question": "기본 정보를 입력해주세요",
+        "inputs": [
+            {
+                "id": "gender",
+                "label": "성별",
+                "type": "select",
+                "options": [
+                    "남성",
+                    "여성"
+                ]
+            },
+            {
+                "id": "age",
+                "label": "나이",
+                "type": "number",
+                "unit": "세"
+            },
+            {
+                "id": "height",
+                "label": "신장",
+                "type": "number",
+                "unit": "cm"
+            },
+            {
+                "id": "weight",
+                "label": "체중",
+                "type": "number",
+                "unit": "kg"
+            }
+        ]
+    },
+    {
+        "id": "q2",
+        "step": 2,
+        "question": "성격이 대범하신가요? 섬세하신가요?",
+        "options": [
+            {
+                "text": "대범하다",
+                "id": "q2_opt1"
+            },
+            {
+                "text": "중간이다",
+                "id": "q2_opt2"
+            },
+            {
+                "text": "섬세하다",
+                "id": "q2_opt3"
+            }
+        ]
+    },
+    {
+        "id": "q3",
+        "step": 2,
+        "question": "행동이 빠른 편인가요? 느린 편인가요?",
+        "options": [
+            {
+                "text": "빠르다",
+                "id": "q3_opt1"
+            },
+            {
+                "text": "중간이다",
+                "id": "q3_opt2"
+            },
+            {
+                "text": "느리다",
+                "id": "q3_opt3"
+            }
+        ]
+    },
+    {
+        "id": "q4",
+        "step": 2,
+        "question": "모든 일에 적극적인가요? 소극적인가요?",
+        "options": [
+            {
+                "text": "적극적이다",
+                "id": "q4_opt1"
+            },
+            {
+                "text": "중간이다",
+                "id": "q4_opt2"
+            },
+            {
+                "text": "소극적이다",
+                "id": "q4_opt3"
+            }
+        ]
+    },
+    {
+        "id": "q5",
+        "step": 2,
+        "question": "성격이 외향적인가요? 내성적인가요?",
+        "options": [
+            {
+                "text": "외향적이다",
+                "id": "q5_opt1"
+            },
+            {
+                "text": "중간이다",
+                "id": "q5_opt2"
+            },
+            {
+                "text": "내성적이다",
+                "id": "q5_opt3"
+            }
+        ]
+    },
+    {
+        "id": "q6",
+        "step": 2,
+        "question": "남성적인 편인가요? 여성적인 편인가요?",
+        "options": [
+            {
+                "text": "남성적이다",
+                "id": "q6_opt1"
+            },
+            {
+                "text": "중간이다",
+                "id": "q6_opt2"
+            },
+            {
+                "text": "여성적이다",
+                "id": "q6_opt3"
+            }
+        ]
+    },
+    {
+        "id": "q7",
+        "step": 2,
+        "question": "가끔 흥분하는 편인가요? 이성적인 편인가요?",
+        "options": [
+            {
+                "text": "흥분하는 편이다",
+                "id": "q7_opt1"
+            },
+            {
+                "text": "중간이다",
+                "id": "q7_opt2"
+            },
+            {
+                "text": "이성적인 편이다",
+                "id": "q7_opt3"
+            }
+        ]
+    },
+    {
+        "id": "q8",
+        "step": 2,
+        "question": "평소 소화는 어떠한가요?",
+        "options": [
+            {
+                "text": "소화가 잘 된다",
+                "id": "q8_opt1"
+            },
+            {
+                "text": "소화가 잘 안되지만 불편하지 않다",
+                "id": "q8_opt2"
+            },
+            {
+                "text": "소화가 안되고 불편함도 느낀다",
+                "id": "q8_opt3"
+            }
+        ]
+    },
+    {
+        "id": "q9",
+        "step": 2,
+        "question": "평소 입맛은 어떠한가요?",
+        "options": [
+            {
+                "text": "좋은 편이다",
+                "id": "q9_opt1"
+            },
+            {
+                "text": "중간이다",
+                "id": "q9_opt2"
+            },
+            {
+                "text": "안 좋은 편이다",
+                "id": "q9_opt3"
+            }
+        ]
+    },
+    {
+        "id": "q10",
+        "step": 2,
+        "question": "평소 땀을 어느 정도 흘리는 편인가요?",
+        "options": [
+            {
+                "text": "많다",
+                "id": "q10_opt1"
+            },
+            {
+                "text": "중간",
+                "id": "q10_opt2"
+            },
+            {
+                "text": "적다",
+                "id": "q10_opt3"
+            }
+        ]
+    },
+    {
+        "id": "q11",
+        "step": 2,
+        "question": "땀을 흘리고 난 뒤 기분이 어떠한가요?",
+        "options": [
+            {
+                "text": "상쾌하다",
+                "id": "q11_opt1"
+            },
+            {
+                "text": "피곤하다",
+                "id": "q11_opt2"
+            },
+            {
+                "text": "아무 느낌 없다",
+                "id": "q11_opt3"
+            }
+        ]
+    },
+    {
+        "id": "q12",
+        "step": 2,
+        "gender": "female",
+        "question": "변이 마려운 신호가 왔을 때 참기 어려운가요?",
+        "options": [
+            {
+                "text": "자주 그렇다",
+                "id": "q12_opt1"
+            },
+            {
+                "text": "가끔 그렇다",
+                "id": "q12_opt2"
+            },
+            {
+                "text": "없다 (잘 참는다)",
+                "id": "q12_opt3"
+            }
+        ]
+    },
+    {
+        "id": "q13",
+        "step": 2,
+        "gender": "male",
+        "question": "밤(잠을 잘 때)에 소변을 몇 회 보나요?",
+        "options": [
+            {
+                "text": "0회",
+                "id": "q13_opt1"
+            },
+            {
+                "text": "1회",
+                "id": "q13_opt2"
+            },
+            {
+                "text": "2회 이상",
+                "id": "q13_opt3"
+            }
+        ]
+    },
+    {
+        "id": "q14",
+        "step": 2,
+        "question": "평소 추위, 더위 중 어느 것이 더 싫은가요?",
+        "options": [
+            {
+                "text": "추위가 싫다",
+                "id": "q14_opt1"
+            },
+            {
+                "text": "더위가 싫다",
+                "id": "q14_opt2"
+            },
+            {
+                "text": "모두 싫거나 모두 괜찮다",
+                "id": "q14_opt3"
+            }
+        ]
+    },
+    {
+        "id": "q15",
+        "step": 2,
+        "question": "평소 마시는 물의 온도는 어떠한가요?",
+        "options": [
+            {
+                "text": "주로 따뜻한 물",
+                "id": "q15_opt1"
+            },
+            {
+                "text": "주로 찬물",
+                "id": "q15_opt2"
+            },
+            {
+                "text": "가리지 않고 마신다",
+                "id": "q15_opt3"
+            }
+        ]
+    }
+]

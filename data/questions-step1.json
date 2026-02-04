@@ -1,0 +1,181 @@
+[
+  {
+    "id": "q1",
+    "step": 1,
+    "question": "정확한 진단을 위해 기본 정보를 알려주세요",
+    "type": "input",
+    "inputs": [
+      {
+        "id": "gender",
+        "label": "성별",
+        "type": "select",
+        "options": [
+          "남성",
+          "여성"
+        ]
+      },
+      {
+        "id": "age",
+        "label": "나이",
+        "type": "number",
+        "unit": "세"
+      },
+      {
+        "id": "height",
+        "label": "키",
+        "type": "number",
+        "unit": "cm"
+      },
+      {
+        "id": "weight",
+        "label": "몸무게",
+        "type": "number",
+        "unit": "kg"
+      }
+    ]
+  },
+  {
+    "id": "step1_q1",
+    "step": 1,
+    "question": "평소 나의 성향과 에너지 방향은?",
+    "options": [
+      {
+        "text": "외향적이고 활동적이며, 사람들과 어울리는 것을 좋아한다",
+        "score": {
+          "yang": 3
+        },
+        "weight": 3
+      },
+      {
+        "text": "약간 외향적이지만, 혼자 있는 시간도 필요하다",
+        "score": {
+          "yang": 1
+        },
+        "weight": 2
+      },
+      {
+        "text": "조용하고 내향적이며, 깊이 있는 대화를 선호한다",
+        "score": {
+          "eum": 3
+        },
+        "weight": 3
+      }
+    ]
+  },
+  {
+    "id": "step1_q2",
+    "step": 1,
+    "question": "나의 목소리 톤과 말하는 방식은?",
+    "options": [
+      {
+        "text": "크고 분명하며, 빠르게 말하는 편이다",
+        "score": {
+          "yang": 2
+        },
+        "weight": 2
+      },
+      {
+        "text": "보통 톤이며, 상황에 따라 다르다",
+        "score": {
+          "yang": 1,
+          "eum": 1
+        },
+        "weight": 1
+      },
+      {
+        "text": "부드럽고 낮은 톤이며, 천천히 말한다",
+        "score": {
+          "eum": 2
+        },
+        "weight": 2
+      }
+    ]
+  },
+  {
+    "id": "step1_q3",
+    "step": 1,
+    "question": "평소 걸음걸이와 행동 속도는?",
+    "options": [
+      {
+        "text": "빠르고 활기차게 움직인다",
+        "score": {
+          "yang": 3
+        },
+        "weight": 2
+      },
+      {
+        "text": "보통 속도로 움직인다",
+        "score": {
+          "yang": 1,
+          "eum": 1
+        },
+        "weight": 1
+      },
+      {
+        "text": "천천히 신중하게 움직인다",
+        "score": {
+          "eum": 3
+        },
+        "weight": 2
+      }
+    ]
+  },
+  {
+    "id": "step1_q4",
+    "step": 1,
+    "question": "나의 눈빛과 표정은?",
+    "options": [
+      {
+        "text": "눈빛이 강렬하고 표정이 풍부하다",
+        "score": {
+          "yang": 2
+        },
+        "weight": 2
+      },
+      {
+        "text": "평범하고 무난한 편이다",
+        "score": {
+          "yang": 1,
+          "eum": 1
+        },
+        "weight": 1
+      },
+      {
+        "text": "차분하고 온화한 인상이다",
+        "score": {
+          "eum": 2
+        },
+        "weight": 2
+      }
+    ]
+  },
+  {
+    "id": "step1_q5",
+    "step": 1,
+    "question": "스트레스를 받을 때 나는?",
+    "options": [
+      {
+        "text": "바로 말하거나 행동으로 표출한다",
+        "score": {
+          "yang": 3
+        },
+        "weight": 2
+      },
+      {
+        "text": "상황에 따라 다르게 반응한다",
+        "score": {
+          "yang": 1,
+          "eum": 1
+        },
+        "weight": 1
+      },
+      {
+        "text": "속으로 삭이고 혼자 해결하려 한다",
+        "score": {
+          "eum": 3
+        },
+        "weight": 2
+      }
+    ]
+  }
+]
