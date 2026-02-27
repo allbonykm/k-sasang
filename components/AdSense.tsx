@@ -8,12 +8,12 @@ interface AdSenseProps {
   responsive?: boolean
 }
 
-export default function AdSense({ 
+export default function AdSense({
   slot = 'default',
   format = 'auto',
-  responsive = true 
+  responsive = true
 }: AdSenseProps) {
-  
+
   useEffect(() => {
     try {
       // @ts-ignore
@@ -42,7 +42,7 @@ export default function AdSense({
     <ins
       className="adsbygoogle"
       style={{ display: 'block' }}
-      data-ad-client={process.env.NEXT_PUBLIC_ADSENSE_ID || 'ca-pub-XXXXXX'}
+      data-ad-client={process.env.NEXT_PUBLIC_ADSENSE_ID || 'ca-pub-4481147409207825'}
       data-ad-slot={slot}
       data-ad-format={format}
       data-full-width-responsive={responsive.toString()}
