@@ -1,0 +1,15 @@
+// Node.js dependencies (Install fresh on Server PC)
+node_modules
+
+// Next.js build output (Build fresh on Server PC)
+.next
+
+// Git history
+.git
+
+// Environment variables (Manually copy if needed, but safe to sync .env.local if private)
+// .env*.local
+
+// Syncthing specific
+.stfolder
+.stignore
